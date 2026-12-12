@@ -31,5 +31,3 @@ class HeaderLinkTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
-
-[executed on device: Pulkits-MacBook-Air.local (2b766d8f-7b8f-4226-82b2-e8bcf810a664)]
